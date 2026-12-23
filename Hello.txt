@@ -1,2 +1,5 @@
+
 Hello, Git!
-Im learning GIt
+I'm learning Git
+line three
+line four
